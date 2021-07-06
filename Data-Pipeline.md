@@ -21,6 +21,7 @@ Mapping Document - Master Data Tables to Dimensions
  
 Mapping Document - Transaction Tables to Facts  
 
-| Target Table  |  Target Column  | Source Table |  Source Column  |        Description           |
-| ------------- | --------------- | ------------ | --------------  | ---------------------------- | 
-| dim_customers |                 | customers    |                 | Get all columns from Source  |
+|     Target Table        |    Target Column    | Source Table |  Source Column  |        Description           |
+| ----------------------  |-------------------- | ------------ | --------------  | ---------------------------- | 
+| fact_product_revnue_dly | outstanding_revenue |              |                 | Just store the date part of ignoring time stamp. (e.g: 20140101) |
+| fact_product_revnue_dly | outstanding_revenue |              |                 | Just store the date part of i|
