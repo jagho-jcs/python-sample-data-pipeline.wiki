@@ -27,7 +27,7 @@ Mapping Document - Transaction Tables to Facts
 | fact_product_revenue_dly | product_id          | order_items  | order_item_product _id | Get the product ids as per this mapping. |
 | fact_product_revenue_dly | product_revenue     | order_items  | order_item_subtotal    | <li>Filtering - COMPLETE or CLOSED<br>orders (orders.orders_status)<li>Aggregation - <br>sum(order_item_subtotal) group by orders.order_date and<br>order_items.order_item_product_id | 
 | fact_product_revenue_dly | outstanding_revenue | order_items  | order_item_subtotal    | <li>Filtering - PENDING_PAYMENT or PROCESSING or PENDING<br>orders (orders.orders_status)<li>Aggregation - <br>sum(order_item_subtotal) group by orders.order_date and<br>order_items.order_item_product_id |     
-| fact_product_revenue_dly | total_order_cnt     | orders       |                        |  <li>Aggregation - count(1) group by    |
+| fact_product_revenue_dly | total_order_cnt     | orders       |                        |  <li>Aggregation - count(1) group by orders.order_date and<br>order_items.order_item_product_id   |
 | fact_product_revenue_dly |                     |              |                        |                                         |
 | fact_product_revenue_dly |                     |              |                        |                                         |
 | fact_product_revenue_dly |                     |              |                        |                                         |
