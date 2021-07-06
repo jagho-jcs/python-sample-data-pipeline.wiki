@@ -1,5 +1,6 @@
 Mapping Document - Master Data Tables to Dimensions  
 * Type 1 Dimension  
+* Apply transformation rules based upon this mapping.
 
 | Target Table  |  Target Column  | Source Table |  Source Column  |        Description           |
 | ------------- | --------------- | ------------ | --------------  | ---------------------------- | 
