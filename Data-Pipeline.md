@@ -19,4 +19,8 @@ Mapping Document - Master Data Tables to Dimensions
 | dim_products  | batch_id        |              |                 |                              |
 | dim_products  | batch_name      |              |                 |                              |
  
-Mapping Document - Transaction Tables to Facts
+Mapping Document - Transaction Tables to Facts  
+
+| Target Table  |  Target Column  | Source Table |  Source Column  |        Description           |
+| ------------- | --------------- | ------------ | --------------  | ---------------------------- | 
+| dim_customers |                 | customers    |                 | Get all columns from Source  |
