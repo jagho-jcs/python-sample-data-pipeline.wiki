@@ -4,7 +4,7 @@ These are the details related to the data warehouse into which data should be lo
 * Port Number
 * Database Name: retail_dw
 * User Name
-* Password
+* Password  
 Here are the details about Facts and Dimensions
 * Facts
     *  fact_product_revenue_dly
