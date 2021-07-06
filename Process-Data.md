@@ -1,6 +1,8 @@
 Mapping Document - Master Data Tables to Dimensions  
 * Type 1 Dimension  
 * Apply transformation rules based upon this mapping.
+* Approach 1 - Get join results by running a join query between 3 tables.
+* Approach 2 - Get data from all the master data tables, apply processing (join) as part of the pipeline
 
 | Target Table  |  Target Column  | Source Table |  Source Column  |        Description           |
 | ------------- | --------------- | ------------ | --------------  | ---------------------------- | 
