@@ -19,7 +19,10 @@ Mapping Document - Master Data Tables to Dimensions
 | dim_products  | batch_id        |              |                 |                              |
 | dim_products  | batch_name      |              |                 |                              |
  
-Mapping Document - Transaction Tables to Facts  
+Mapping Document - Transaction Tables to Facts
+* Get all the required fields from orders and order_items by passing a data as an argument 
+* Filtering and Aggregations should be done using Pandas as part of the pipeline
+* Data should be filtered and pre-aggregated as per the transformation logic and then should be stored into the fact
 
 |     Target Table         |    Target Column    | Source Table |  Source Column         |               Description               |
 | ----------------------   |-------------------- | ------------ | --------------         | --------------------------------------- | 
