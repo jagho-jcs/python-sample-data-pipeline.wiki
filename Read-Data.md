@@ -1,2 +1,2 @@
 * Frequency: DAILY
-* Schedule: SLA - tbd
+* Schedule: 2 AM Every Day
