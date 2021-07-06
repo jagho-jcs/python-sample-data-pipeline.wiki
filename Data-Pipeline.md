@@ -23,7 +23,7 @@ Mapping Document - Transaction Tables to Facts
 
 |     Target Table         |    Target Column    | Source Table |  Source Column         |               Description               |
 | ----------------------   |-------------------- | ------------ | --------------         | --------------------------------------- | 
-| fact_product_revenue_dly | date_id (int)       | orders       | order_date (date)      | Just store the date part of ignoring time stamp.<br>(e.g: 20140101)|
+| fact_product_revenue_dly | date_id (int)       | orders       | order_date (date)      | Just store the date part of ignoring time stamp.(e.g: 20140101)|
 | fact_product_revenue_dly | product_id          | order_items  | order_item_product _id | Get the product ids as per this mapping. |
 | fact_product_revenue_dly | product_revenue     | order_items  | order_item_subtotal    | <li>Filtering - COMPLETE or CLOSED<br>orders (orders.orders_status)<li>Aggregation - <br>sum(order_item_subtotal) group by orders.order_date and<br>order_items.order_item_product_id | 
 | fact_product_revenue_dly | outstanding_revenue | order_items  | order_item_subtotal    | <li>Filtering - PENDING_PAYMENT or PROCESSING or PENDING<br>orders (orders.orders_status)<li>Aggregation - <br>sum(order_item_subtotal) group by orders.order_date and<br>order_items.order_item_product_id |     
