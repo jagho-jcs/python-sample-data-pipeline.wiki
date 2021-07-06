@@ -3,10 +3,11 @@
   * date_id
   * product_id
   * product_revenue
-  * outstanding revenue
+  * outstanding_revenue
   * total_order_cnt
   * revenue_order_cnt
   * cancelled_order_cnt
+  * outstanding_order_cnt
   * batch_id (referring to control table
   * batch_date
 
