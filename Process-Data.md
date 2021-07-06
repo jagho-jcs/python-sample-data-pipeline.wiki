@@ -1,6 +1,3 @@
-## Read Data
-## Process Data
-
 Mapping Document - Master Data Tables to Dimensions  
 * Type 1 Dimension  
 
