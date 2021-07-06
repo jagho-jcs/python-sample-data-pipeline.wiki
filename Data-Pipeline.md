@@ -1,7 +1,9 @@
-* Read Data
-* Process Data
+## Read Data
+## Process Data
 
-Mapping Document - Master Data Tables to Dimensions 
+Mapping Document - Master Data Tables to Dimensions  
+* Type 1 Dimension  
+
 | Target Table  |  Target Column  | Source Table |  Source Column  |        Description           |
 | ------------- | --------------- | ------------ | --------------  | ---------------------------- | 
 | dim_customers |                 | customers    |                 | Get all columns from Source  |
