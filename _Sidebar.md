@@ -10,3 +10,5 @@
 * [Source Database Details](https://github.com/jagho-jcs/python-sample-data-pipeline/wiki/Source-Database)
 * [Target Database Details](https://github.com/jagho-jcs/python-sample-data-pipeline/wiki/Target-Database)
 
+## AWS Infrastructure
+* [Low Level Design](https://github.com/jagho-jcs/python-sample-data-pipeline/blob/main/images/Infrastructure.png)
